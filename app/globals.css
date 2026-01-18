@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FBFBFA;
+  --foreground: #2A2A2A;
+  --accent: #B87860;
+  --muted: #6B6B6B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --font-serif: var(--font-playfair);
+  --font-mono: var(--font-jetbrains);
+  --font-sans: var(--font-inter);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Custom selection colors */
+::selection {
+  background-color: var(--accent);
+  color: var(--background);
+}
